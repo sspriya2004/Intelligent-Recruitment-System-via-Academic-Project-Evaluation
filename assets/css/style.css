@@ -1,0 +1,608 @@
+/* Certificate-specific styles */
+.certificate-card {
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    transition: transform 0.2s, box-shadow 0.2s;
+    margin-bottom: 20px;
+    overflow: hidden;
+}
+
+.certificate-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+}
+
+.certificate-header {
+    padding: 15px 20px;
+    color: white;
+    font-weight: 600;
+}
+
+.certificate-header.participation {
+    background-color: #1e88e5;
+}
+
+.certificate-header.innovation {
+    background-color: #B8860B;
+}
+
+.certificate-header.best_project {
+    background-color: #1e90ff;
+}
+
+.certificate-icon {
+    font-size: 2rem;
+    margin-right: 10px;
+}
+
+.certificate-body {
+    padding: 20px;
+}
+
+.certificate-footer {
+    background-color: #f8f9fa;
+    padding: 10px 20px;
+    border-top: 1px solid #e9ecef;
+}
+
+/* Certificate generation info box */
+.certificate-info {
+    background-color: #e7f3ff;
+    border-radius:#e7f3ff;
+    border-left: 4px solid #0d6efd;
+    padding: 15px;
+    margin-top: 20px;
+}
+
+.certificate-info h5 {
+    color: #0d6efd;
+    margin-bottom: 10px;
+}
+
+.certificate-info ul {
+    margin-bottom: 0;
+    padding-left: 20px;
+}
+
+.certificate-info li {
+    margin-bottom: 5px;
+}
+
+/* Dashboard card hover effects */
+.card-option {
+    transition: transform 0.2s, box-shadow 0.2s;
+    position: relative;
+    cursor: pointer;
+}
+
+.card-option:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+}
+
+.card-option i {
+    font-size: 2rem;
+    color: #0d6efd;
+    margin-bottom: 10px;
+}
+
+/* Badge styling */
+.badge-unread {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    font-size: 0.8rem;
+    padding: 5px 8px;
+}
+
+/* Message card styling */
+.message-card {
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    margin-bottom: 15px;
+}
+
+.message-card .card-body {
+    padding: 15px;
+}
+
+.message-card.unread {
+    border-left: 5px solid #0d6efd;
+}
+
+.mark-read-btn {
+    float: right;
+    font-size: 0.85rem;
+}
+
+/* Page headers */
+.page-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.page-header h2 {
+    font-weight: 600;
+    color: #0d6efd;
+}
+
+/* Alert styling */
+.alert {
+    border-radius: 8px;
+    border: none;
+}
+
+.alert-success {
+    background-color: #d4edda;
+    color: #155724;
+}
+
+.alert-danger {
+    background-color: #f8d7da;
+    color: #721c24;
+}
+
+.alert-info {
+    background-color: #d1ecf1;
+    color: #0c5460;
+}
+
+/* Button styling */
+.btn {
+    border-radius: 6px;
+    font-weight: 500;
+    padding: 8px 16px;
+}
+
+.btn-primary {
+    background-color: #0d6efd;
+    border-color: #0d6efd;
+}
+
+.btn-primary:hover {
+    background-color: #0b5ed7;
+    border-color: #0a58ca;
+}
+
+.btn-success {
+    background-color: #198754;
+    border-color: #198754;
+}
+
+.btn-success:hover {
+    background-color: #157347;
+    border-color: #146c43;
+}
+
+.btn-outline-primary {
+    color: #0d6efd;
+    border-color: #0d6efd;
+}
+
+.btn-outline-primary:hover {
+    background-color: #0d6efd;
+    color: white;
+}
+
+/* Card styling */
+.card {
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    border: none;
+}
+
+.card-title {
+    color: #333;
+    font-weight: 600;
+}
+
+.card-subtitle {
+    color: #6c757d;
+    font-size: 0.9rem;
+}
+
+/* Form styling */
+.form-control {
+    border-radius: 6px;
+    border: 1px solid #ced4da;
+    padding: 10px 12px;
+}
+
+.form-control:focus {
+    border-color: #86b7fe;
+    box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.25);
+}
+
+.form-label {
+    font-weight: 500;
+    margin-bottom: 8px;
+    color: #495057;
+}
+
+.form-text {
+    font-size: 0.875rem;
+    color: #6c757d;
+}
+
+/* Navbar styling */
+.navbar {
+    box-shadow: 0 2px 4px rgba(0,0,0,.1);
+}
+
+.navbar-brand {
+    font-weight: 600;
+    color: #0d6efd !important;
+}
+
+/* Container spacing */
+.container {
+    padding-top: 20px;
+    padding-bottom: 40px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .certificate-card {
+        margin-bottom: 15px;
+    }
+    
+    .card-option {
+        margin-bottom: 15px;
+    }
+    
+    .page-header h2 {
+        font-size: 1.5rem;
+    }
+    
+    .badge-unread {
+        font-size: 0.7rem;
+        padding: 3px 6px;
+    }
+}
+
+/* Certificate-specific styles */
+.certificate-card {
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    transition: transform 0.2s, box-shadow 0.2s;
+    margin-bottom: 20px;
+    overflow: hidden;
+}
+
+.certificate-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+}
+
+.certificate-header {
+    padding: 15px 20px;
+    color: white;
+    font-weight: 600;
+}
+
+.certificate-header.participation {
+    background-color: #1e88e5;
+}
+
+.certificate-header.innovation {
+    background-color: #B8860B;
+}
+
+.certificate-header.best_project {
+    background-color: #1e90ff;
+}
+
+.certificate-icon {
+    font-size: 2rem;
+    margin-right: 10px;
+}
+
+.certificate-body {
+    padding: 20px;
+}
+
+.certificate-footer {
+    background-color: #f8f9fa;
+    padding: 10px 20px;
+    border-top: 1px solid #e9ecef;
+}
+
+/* Certificate generation info box */
+.certificate-info {
+    background-color: #e7f3ff;
+    border-left: 4px solid #0d6efd;
+    padding: 15px;
+    margin-top: 20px;
+}
+
+.certificate-info h5 {
+    color: #0d6efd;
+    margin-bottom: 10px;
+}
+
+.certificate-info ul {
+    margin-bottom: 0;
+    padding-left: 20px;
+}
+
+.certificate-info li {
+    margin-bottom: 5px;
+}
+
+/* Dashboard card hover effects */
+.card-option {
+    transition: transform 0.2s, box-shadow 0.2s;
+    position: relative;
+    cursor: pointer;
+}
+
+.card-option:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+}
+
+.card-option i {
+    font-size: 2rem;
+    color: #0d6efd;
+    margin-bottom: 10px;
+}
+
+/* Badge styling */
+.badge-unread {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    font-size: 0.8rem;
+    padding: 5px 8px;
+}
+
+/* Message card styling */
+.message-card {
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    margin-bottom: 15px;
+}
+
+.message-card .card-body {
+    padding: 15px;
+}
+
+.message-card.unread {
+    border-left: 5px solid #0d6efd;
+}
+
+.mark-read-btn {
+    float: right;
+    font-size: 0.85rem;
+}
+
+/* Page headers */
+.page-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.page-header h2 {
+    font-weight: 600;
+    color: #0d6efd;
+}
+
+/* Alert styling */
+.alert {
+    border-radius: 8px;
+    border: none;
+}
+
+.alert-success {
+    background-color: #d4edda;
+    color: #155724;
+}
+
+.alert-danger {
+    background-color: #f8d7da;
+    color: #721c24;
+}
+
+.alert-info {
+    background-color: #d1ecf1;
+    color: #0c5460;
+}
+
+/* Button styling */
+.btn {
+    border-radius: 6px;
+    font-weight: 500;
+    padding: 8px 16px;
+}
+
+.btn-primary {
+    background-color: #0d6efd;
+    border-color: #0d6efd;
+}
+
+.btn-primary:hover {
+    background-color: #0b5ed7;
+    border-color: #0a58ca;
+}
+
+.btn-success {
+    background-color: #198754;
+    border-color: #198754;
+}
+
+.btn-success:hover {
+    background-color: #157347;
+    border-color: #146c43;
+}
+
+.btn-outline-primary {
+    color: #0d6efd;
+    border-color: #0d6efd;
+}
+
+.btn-outline-primary:hover {
+    background-color: #0d6efd;
+    color: white;
+}
+
+/* Card styling */
+.card {
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    border: none;
+}
+
+.card-title {
+    color: #333;
+    font-weight: 600;
+}
+
+.card-subtitle {
+    color: #6c757d;
+    font-size: 0.9rem;
+}
+
+/* Form styling */
+.form-control {
+    border-radius: 6px;
+    border: 1px solid #ced4da;
+    padding: 10px 12px;
+}
+
+.form-control:focus {
+    border-color: #86b7fe;
+    box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.25);
+}
+
+.form-label {
+    font-weight: 500;
+    margin-bottom: 8px;
+    color: #495057;
+}
+
+.form-text {
+    font-size: 0.875rem;
+    color: #6c757d;
+}
+
+/* Navbar styling */
+.navbar {
+    box-shadow: 0 2px 4px rgba(0,0,0,.1);
+}
+
+.navbar-brand {
+    font-weight: 600;
+    color: #0d6efd !important;
+}
+
+/* Container spacing */
+.container {
+    padding-top: 20px;
+    padding-bottom: 40px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .certificate-card {
+        margin-bottom: 15px;
+    }
+    
+    .card-option {
+        margin-bottom: 15px;
+    }
+    
+    .page-header h2 {
+        font-size: 1.5rem;
+    }
+    
+    .badge-unread {
+        font-size: 0.7rem;
+        padding: 3px 6px;
+    }
+}
+
+/* Report Builder specific styles */
+.section-title {
+    font-weight: 600;
+    color: #495057;
+    border-bottom: 1px solid #dee2e6;
+    padding-bottom: 5px;
+    margin-bottom: 15px;
+}
+
+.screenshot-preview {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.screenshot-preview img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 1px solid #dee2e6;
+}
+
+.report-preview {
+    background-color: #f8f9fa;
+    border: 1px solid #dee2e6;
+    border-radius: 8px;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+.report-section {
+    margin-bottom: 15px;
+    padding-bottom: 15px;
+    border-bottom: 1px dashed #dee2e6;
+}
+
+.report-section:last-child {
+    border-bottom: none;
+}
+
+.report-section h5 {
+    color: #0d6efd;
+    margin-bottom: 10px;
+}
+
+.screenshot-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.screenshot-item {
+    position: relative;
+    width: 200px;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.screenshot-item img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.screenshot-caption {
+    padding: 8px;
+    background-color: #f8f9fa;
+    font-size: 0.875rem;
+    text-align: center;
+}
+
+.action-buttons {
+    display: flex;
+    gap: 5px;
+    justify-content: center;
+}
+
+.btn-action {
+    padding: 0.25rem 0.5rem;
+    font-size: 0.875rem;
+}
